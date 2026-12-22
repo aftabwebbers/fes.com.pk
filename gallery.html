@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Falcon English School</title>
+  <meta name="description" content="Explore campus life, modern science labs, computer lab activities, interactive classrooms, and sports day events at Falcon English School.">
+  
+  <link rel="icon" type="image/png" href="assets/images/real-logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand-link" aria-label="Falcon English School Home">
+        <img src="assets/images/real-logo.png" alt="Falcon English School Logo" class="brand-logo-img">
+        <span class="brand-fes-text">FES</span>
+      </a>
+
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#facilities">Facilities</a></li>
+          <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="index.html#admissions" class="btn btn-amber nav-cta-btn">Admissions Open</a>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="assets/images/real-logo.png" alt="Falcon English School Logo" style="width: 38px; height: 38px; border-radius: 50%; object-fit: cover;">
+        <strong>FES</strong>
+      </div>
+      <button class="mobile-drawer-close">&times;</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="index.html#facilities">Facilities</a></li>
+      <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="index.html#admissions" class="btn btn-amber" style="width: 100%; margin-top: auto;">Apply for Admission</a>
+  </aside>
+
+  <main>
+    <section class="gallery-hero">
+      <div class="container text-center">
+        <span class="section-badge badge-white">Visual Archive &amp; Media Hub</span>
+        <h1 style="color: #FFF; margin-bottom: 14px;">Falcon School Visual Gallery</h1>
+        <p style="color: rgba(255,255,255,0.88); max-width: 680px; margin: 0 auto;">
+          Explore our PTM &amp; Midterm Result celebrations, grand annual stage ceremonies, smart classrooms, eco-awareness drives, and everyday campus pride.
+        </p>
+        <div class="gallery-hero-stats">
+          <span class="gallery-stat-chip"><strong id="gallery-hero-total">64</strong> Curated Moments</span>
+          <span class="gallery-stat-chip"><strong>5</strong> Campus Albums</span>
+          <span class="gallery-stat-chip"><strong>HD</strong> Photos &amp; Ceremony Film</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" data-gallery-mode="full" class="section-padding bg-soft-white">
+      <div class="container">
+        <!-- Curated Album Collection Cards -->
+        <div class="gallery-albums-strip" aria-label="Gallery Albums">
+          <button type="button" class="album-card" data-filter="ptm">
+            <img src="assets/images/gallery/ptm-parent-student-frame.jpg" alt="PTM and Midterm Results Album" loading="lazy">
+            <span class="album-count">10 items</span>
+            <div class="album-card-body">
+              <div class="album-card-title">PTM &amp; Results</div>
+              <div class="album-card-sub">Parent booths &amp; achiever cards</div>
+            </div>
+          </button>
+
+          <button type="button" class="album-card" data-filter="events">
+            <img src="assets/images/gallery/event-grand-stage-panorama.jpg" alt="Ceremonies and Stage Album" loading="lazy">
+            <span class="album-count">24 items</span>
+            <div class="album-card-body">
+              <div class="album-card-title">Ceremonies &amp; Stage</div>
+              <div class="album-card-sub">Annual stage, shields &amp; film</div>
+            </div>
+          </button>
+
+          <button type="button" class="album-card" data-filter="classrooms">
+            <img src="assets/images/gallery/montessori-smart-tv.jpg" alt="Classrooms and Campus Album" loading="lazy">
+            <span class="album-count">20 items</span>
+            <div class="album-card-body">
+              <div class="album-card-title">Classrooms &amp; Campus</div>
+              <div class="album-card-sub">Smart learning, assembly &amp; sports</div>
+            </div>
+          </button>
+
+          <button type="button" class="album-card" data-filter="celebrations">
+            <img src="assets/images/gallery/independence-day-girls.jpg" alt="14th August Celebrations Album" loading="lazy">
+            <span class="album-count">5 items</span>
+            <div class="album-card-body">
+              <div class="album-card-title">14 Aug &amp; Pride</div>
+              <div class="album-card-sub">Independence Day festivities</div>
+            </div>
+          </button>
+
+          <button type="button" class="album-card" data-filter="eco">
+            <img src="assets/images/gallery/eco-plantation-drive.jpg" alt="Green and Awareness Album" loading="lazy">
+            <span class="album-count">5 items</span>
+            <div class="album-card-body">
+              <div class="album-card-title">Green &amp; Awareness</div>
+              <div class="album-card-sub">Sapling drives &amp; clean earth</div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Featured Cinema Spotlight -->
+        <div id="gallery-spotlight" class="gallery-spotlight">
+          <div class="spotlight-main" data-spotlight-id="gal-video-1">
+            <img src="assets/images/gallery/event-shield-presentation.jpg" alt="Annual Honour and Appreciation Shield Ceremony">
+            <span class="spotlight-play-btn" aria-hidden="true">&#9654;</span>
+            <div class="spotlight-backdrop">
+              <span class="spotlight-eyebrow">&#127909; Featured Ceremony Film</span>
+              <h2 class="spotlight-title">Annual Honour &amp; Appreciation Shield Ceremony</h2>
+            </div>
+          </div>
+
+          <div class="spotlight-side">
+            <div class="spotlight-side-card" data-spotlight-id="gal-ptm-2">
+              <img src="assets/images/gallery/ptm-students-group-frame.jpg" alt="Scholars Celebrating Midterm Results at PTM">
+              <div class="spotlight-backdrop">
+                <span class="spotlight-eyebrow">PTM Spotlight</span>
+                <h3 class="spotlight-title">Scholars Celebrating Midterm Results at PTM</h3>
+              </div>
+            </div>
+
+            <div class="spotlight-side-card" data-spotlight-id="gal-evt-1">
+              <img src="assets/images/gallery/event-grand-stage-panorama.jpg" alt="Grand Annual Function Stage and Performers">
+              <div class="spotlight-backdrop">
+                <span class="spotlight-eyebrow">Annual Function</span>
+                <h3 class="spotlight-title">Grand Annual Function Stage &amp; Performers</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Boto-Style Category Navigation -->
+        <div class="gallery-filters">
+          <button type="button" class="gallery-filter-btn active" data-filter="all">All Moments <span class="filter-count">64</span></button>
+          <button type="button" class="gallery-filter-btn" data-filter="ptm">PTM &amp; Results <span class="filter-count">10</span></button>
+          <button type="button" class="gallery-filter-btn" data-filter="events">Ceremonies &amp; Stage <span class="filter-count">24</span></button>
+          <button type="button" class="gallery-filter-btn" data-filter="classrooms">Classrooms &amp; Campus <span class="filter-count">20</span></button>
+          <button type="button" class="gallery-filter-btn" data-filter="celebrations">14 Aug &amp; Pride <span class="filter-count">5</span></button>
+          <button type="button" class="gallery-filter-btn" data-filter="eco">Green &amp; Awareness <span class="filter-count">5</span></button>
+          <a href="videos.html" class="gallery-filter-btn gallery-video-page-link">&#127909; Videos</a>
+        </div>
+
+        <!-- Boto Centered-Focus 3-Panel Editorial Showcase -->
+        <div class="boto-showcase-wrap" aria-label="Featured Gallery Showcase">
+          <button type="button" class="boto-nav-btn boto-prev" aria-label="Previous photo">&#10094;</button>
+          <div class="boto-showcase" id="boto-showcase"></div>
+          <button type="button" class="boto-nav-btn boto-next" aria-label="Next photo">&#10095;</button>
+        </div>
+
+        <!-- Clean Minimalist Photo Grid -->
+        <div class="gallery-grid"></div>
+
+        <!-- Empty State -->
+        <div id="gallery-empty-state" class="gallery-empty-state">
+          <h3 style="margin-bottom: 8px; color: var(--charcoal);">No matching moments found</h3>
+          <p style="margin-bottom: 18px;">Try another category or switch back to all campus albums.</p>
+          <button type="button" id="btn-gallery-reset-empty" class="btn btn-primary">Show All Moments</button>
+        </div>
+
+        <!-- Progressive Reveal Controls -->
+        <div class="gallery-load-more-wrap">
+          <button type="button" id="btn-gallery-load-more" class="btn btn-primary">Load More Moments</button>
+          <button type="button" id="btn-gallery-show-all" class="btn btn-outline-teal">View All Moments</button>
+          <a href="videos.html" class="btn btn-amber">&#127909; Open Video Page &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cinema Lightbox Modal -->
+  <div id="gallery-lightbox" class="lightbox-modal" aria-hidden="true" role="dialog">
+    <div class="lightbox-topbar">
+      <div class="lightbox-caption"></div>
+      <div class="lightbox-tools">
+        <button type="button" id="lightbox-zoom-btn" class="lightbox-tool-btn" title="Zoom (Z)">&#128269; <span class="lightbox-tool-label">Zoom</span></button>
+        <button type="button" id="lightbox-fs-btn" class="lightbox-tool-btn" title="Fullscreen">&#9974; <span class="lightbox-tool-label">Fullscreen</span></button>
+        <a id="lightbox-download-btn" class="lightbox-tool-btn" href="#" download title="Download">&#11015; <span class="lightbox-tool-label">Download</span></a>
+        <button type="button" class="lightbox-close" aria-label="Close viewer">&times;</button>
+      </div>
+    </div>
+
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav-btn lightbox-prev" aria-label="Previous">&#10094;</button>
+      <div class="lightbox-content">
+        <img class="lightbox-img" src="" alt="Gallery Preview">
+        <video class="lightbox-video" controls playsinline style="display:none;"></video>
+      </div>
+      <button type="button" class="lightbox-nav-btn lightbox-next" aria-label="Next">&#10095;</button>
+    </div>
+
+    <div class="lightbox-filmstrip" aria-label="Thumbnails"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <div style="margin-bottom: 20px;">
+        <img src="assets/images/real-logo.png" alt="Falcon English School Logo" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; margin: 0 auto 10px auto;">
+        <h3 style="color: #FFF;">FALCON ENGLISH SCHOOL</h3>
+        <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Building Bright Minds • Inspiring Future Leaders</p>
+      </div>
+      <div class="footer-bottom" style="border: none; justify-content: center; gap: 24px;">
+        <span>&copy; 2026 Falcon English School. All Rights Reserved.</span>
+        <a href="https://maps.app.goo.gl/1iGgBJ7y1USxX9F29" target="_blank" rel="noopener">Official Google Maps Location</a>
+      </div>
+    </div>
+  </footer>
+
+  <script id="fes-gallery-seed" type="application/json">[{"id":"gal-video-1","title":"Annual Honour & Appreciation Shield Ceremony","category":"events","categoryLabel":"Ceremony Video","mediaType":"video","featured":"wide","image":"assets/images/gallery/event-ceremony-highlight.mp4","poster":"assets/images/gallery/event-shield-presentation.jpg"},{"id":"gal-ptm-1","title":"Parent & Student at Midterm Result PTM Frame","category":"ptm","categoryLabel":"PTM & Results","featured":"tall","image":"assets/images/gallery/ptm-parent-student-frame.jpg"},{"id":"gal-ptm-2","title":"Scholars Celebrating Midterm Results at PTM","category":"ptm","categoryLabel":"PTM & Results","featured":"wide","image":"assets/images/gallery/ptm-students-group-frame.jpg"},{"id":"gal-ptm-3","title":"Proud Parent & Young Learners at PTM Booth","category":"ptm","categoryLabel":"PTM & Results","image":"assets/images/gallery/ptm-father-kids-frame.jpg"},{"id":"gal-ptm-4","title":"Family Engagement & Midterm Progress Review","category":"ptm","categoryLabel":"PTM & Results","image":"assets/images/gallery/ptm-family-visit.jpg"},{"id":"gal-ptm-5","title":"Young Achiever PTM Keepsake Portrait","category":"ptm","categoryLabel":"PTM & Results","image":"assets/images/gallery/ptm-young-achiever.jpg"},{"id":"gal-ptm-6","title":"KG-1 Buds Shining at Parents-Teachers Meeting","category":"ptm","categoryLabel":"PTM & Results","image":"assets/images/gallery/ptm-kg1-buds.jpg"},{"id":"gal-ptm-7","title":"Early Years Scholar — Midterm Result Day","category":"ptm","categoryLabel":"PTM & Results","image":"assets/images/gallery/ptm-junior-scholar.jpg"},{"id":"gal-ptm-8","title":"Primary Student at PTM Celebration Frame","category":"ptm","categoryLabel":"PTM & Results","image":"assets/images/gallery/ptm-senior-student.jpg"},{"id":"gal-ptm-9","title":"Top Achievers Awarded Result Certificates","category":"ptm","categoryLabel":"PTM & Results","featured":"wide","image":"assets/images/gallery/ptm-certificates-stage.jpg"},{"id":"gal-ptm-10","title":"Class Certificate & Progress Card Distribution","category":"ptm","categoryLabel":"PTM & Results","image":"assets/images/gallery/ptm-class-certificates.jpg"},{"id":"gal-evt-1","title":"Grand Annual Function Stage & Student Performers","category":"events","categoryLabel":"Ceremonies & Stage","featured":"wide","image":"assets/images/gallery/event-grand-stage-panorama.jpg"},{"id":"gal-evt-2","title":"School Leadership & Chief Guest on Stage","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-leadership-duo.jpg"},{"id":"gal-evt-3","title":"Educator Honour & Appreciation Shield","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-shield-presentation.jpg"},{"id":"gal-evt-4","title":"Students Presenting Moral & Social Messages","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-stage-placard-walk.jpg"},{"id":"gal-evt-5","title":"I Am Your Tomorrow — Student Stage Message","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/stage-placards.jpg"},{"id":"gal-evt-6","title":"Annual Ceremony & Student Oratory","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/stage-speech-1.jpg"},{"id":"gal-evt-7","title":"Young Speaker Addressing School Audience","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/stage-speech-2.jpg"},{"id":"gal-evt-8","title":"Keynote Address at Falcon Auditorium","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-keynote-address.jpg"},{"id":"gal-evt-9","title":"Parents & Distinguished Guests in Auditorium","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-auditorium-parents.jpg"},{"id":"gal-evt-10","title":"Faculty & Guest Panel Discussion","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-panel-discussion.jpg"},{"id":"gal-evt-11","title":"Excellence Award Presentation to Faculty","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-faculty-award.jpg"},{"id":"gal-evt-12","title":"English Language Course Seminar & Team","category":"events","categoryLabel":"Ceremonies & Stage","featured":"tall","image":"assets/images/gallery/event-english-course-launch.jpg"},{"id":"gal-evt-13","title":"Leadership & Honoured Guests at Seminar","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-guest-dignitaries.jpg"},{"id":"gal-evt-14","title":"Motivational Academic Seminar on Stage","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-auditorium-speech.jpg"},{"id":"gal-evt-15","title":"Community Leader & School Award Moment","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-community-honour.jpg"},{"id":"gal-evt-16","title":"Distinguished Guests & Administration Group","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-guests-group.jpg"},{"id":"gal-evt-17","title":"Administration & Senior Faculty on Stage","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-team-stage.jpg"},{"id":"gal-evt-18","title":"Guest Speaker Addressing Faculty & Parents","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-guest-address.jpg"},{"id":"gal-evt-19","title":"Spoken English & Language Development Team","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-english-program-team.jpg"},{"id":"gal-evt-20","title":"Honouring Dedicated Teachers on Stage","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-teachers-honour.jpg"},{"id":"gal-evt-21","title":"Falcon English Language Program Showcase","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-course-highlight.jpg"},{"id":"gal-evt-22","title":"Special Tribute & Shield Award Ceremony","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-stage-tribute.jpg"},{"id":"gal-evt-23","title":"Management & Academic Leadership Recognition","category":"events","categoryLabel":"Ceremonies & Stage","image":"assets/images/gallery/event-management-award.jpg"},{"id":"gal-eco-1","title":"Hands-On Sapling Plantation Drive with Students","category":"eco","categoryLabel":"Green & Awareness","featured":"wide","image":"assets/images/gallery/eco-plantation-drive.jpg"},{"id":"gal-eco-2","title":"Young Eco-Ambassadors with Green Sapling","category":"eco","categoryLabel":"Green & Awareness","image":"assets/images/gallery/eco-green-ambassadors.jpg"},{"id":"gal-eco-3","title":"Students Promoting Tree Plantation & Clean Earth","category":"eco","categoryLabel":"Green & Awareness","image":"assets/images/gallery/eco-girls-plantation.jpg"},{"id":"gal-eco-4","title":"Indoor Greenery & Nature Care Workshop","category":"eco","categoryLabel":"Green & Awareness","image":"assets/images/gallery/eco-classroom-garden.jpg"},{"id":"gal-eco-5","title":"Healthy Youth & Clean Campus Awareness Drive","category":"eco","categoryLabel":"Green & Awareness","image":"assets/images/gallery/eco-health-awareness.jpg"},{"id":"gal-cel-1","title":"14th August Independence Day Celebration","category":"celebrations","categoryLabel":"14 Aug & Pride","featured":"wide","image":"assets/images/gallery/independence-day-girls.jpg"},{"id":"gal-cel-2","title":"Jashn-e-Azadi Student Festivities","category":"celebrations","categoryLabel":"14 Aug & Pride","image":"assets/images/gallery/independence-day-students.jpg"},{"id":"gal-cel-3","title":"Patriotic Spirit — Early Years","category":"celebrations","categoryLabel":"14 Aug & Pride","image":"assets/images/gallery/independence-day-portrait.jpg"},{"id":"gal-cel-4","title":"Young Falconian Celebrating Independence Day","category":"celebrations","categoryLabel":"14 Aug & Pride","image":"assets/images/gallery/independence-day-boy-cap.jpg"},{"id":"gal-cel-5","title":"Early Years Independence Day Showcase","category":"celebrations","categoryLabel":"14 Aug & Pride","image":"assets/images/gallery/independence-day-group-wide.jpg"},{"id":"gal-cls-1","title":"Falcon English School Assembly & Faculty","category":"classrooms","categoryLabel":"Classrooms & Campus","featured":"wide","image":"assets/images/gallery/campus-group.jpg"},{"id":"gal-cls-2","title":"Interactive Classroom Instruction","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/classroom-lecture-1.jpg"},{"id":"gal-cls-3","title":"Concept Clarity & Academic Focus","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/classroom-lecture-2.jpg"},{"id":"gal-cls-4","title":"Pair Reading & Early Literacy Practice","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/classroom-lecture-3.jpg"},{"id":"gal-cls-5","title":"Montessori Activity & Smart Screen Learning","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/montessori-smart-tv.jpg"},{"id":"gal-cls-6","title":"Falconians Group Photo in Main Hall","category":"classrooms","categoryLabel":"Classrooms & Campus","featured":"wide","image":"assets/images/gallery/campus-group-hall.jpg"},{"id":"gal-cls-7","title":"Youngest Falconian in Full Uniform","category":"classrooms","categoryLabel":"Classrooms & Campus","featured":"tall","image":"assets/images/gallery/campus-little-falcon.jpg"},{"id":"gal-cls-8","title":"Students at Campus Sports & Play Court","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-sports-court.jpg"},{"id":"gal-cls-9","title":"Montessori & Prep Scholars Seated Together","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-early-years-row.jpg"},{"id":"gal-cls-10","title":"Disciplined Students in Morning Session","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-senior-boys.jpg"},{"id":"gal-cls-11","title":"Students Attentive During Campus Briefing","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-assembly-sitting.jpg"},{"id":"gal-cls-12","title":"Interactive Student & Parent Hall Gathering","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-hall-gathering.jpg"},{"id":"gal-cls-13","title":"Principal & Faculty Classroom Inspection","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-classroom-visit.jpg"},{"id":"gal-cls-14","title":"Faculty Classroom Briefing & Guidance","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-teacher-briefing.jpg"},{"id":"gal-cls-15","title":"Middle School Students in Academic Session","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-middle-boys.jpg"},{"id":"gal-cls-16","title":"Focused Scholars in School Uniform","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-boys-portrait.jpg"},{"id":"gal-cls-17","title":"Engaged Classroom Learning Environment","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-classroom-attentive.jpg"},{"id":"gal-cls-18","title":"Leadership Interacting with Classroom Students","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/campus-leadership-visit.jpg"},{"id":"gal-cls-19","title":"Proud Falconian at School Ceremony","category":"classrooms","categoryLabel":"Classrooms & Campus","image":"assets/images/gallery/student-portrait.jpg"},{"id":"gal-cls-20","title":"Admissions Open — Play Group to Matric","category":"classrooms","categoryLabel":"Admissions & Campus","image":"assets/images/gallery/admissions-banner.jpg"}]</script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/content-loader.js"></script>
+</body>
+</html>

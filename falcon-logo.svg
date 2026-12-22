@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 110" width="460" height="110" fill="none">
+  <defs>
+    <linearGradient id="falconGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#087E8B"/>
+      <stop offset="100%" stop-color="#055B64"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#DE9E22"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#172A3A" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Emblem / Crest Group -->
+  <g transform="translate(10, 8)" filter="url(#shadow)">
+    <!-- Outer Shield / Circle with luxury dual border -->
+    <circle cx="47" cy="47" r="45" fill="#F7F9FA" stroke="#087E8B" stroke-width="3"/>
+    <circle cx="47" cy="47" r="41" fill="none" stroke="#F4B942" stroke-width="1.8" stroke-dasharray="3 2"/>
+
+    <!-- Stylized Soaring Falcon Silhouette -->
+    <path d="M47 18 C52 28, 68 28, 76 34 C67 36, 58 40, 52 47 C57 44, 65 44, 71 47 C61 51, 52 57, 47 66 C42 57, 33 51, 23 47 C29 44, 37 44, 42 47 C36 40, 27 36, 18 34 C26 28, 42 28, 47 18 Z" fill="url(#falconGrad)"/>
+    
+    <!-- Falcon Head & Sharp Eye Detail -->
+    <circle cx="47" cy="27" r="2.2" fill="#F4B942"/>
+
+    <!-- Open Book Symbol of Wisdom & Scholarship -->
+    <path d="M34 68 C38 65, 43 65, 47 67 C51 65, 56 65, 60 68 L60 77 C56 74, 51 74, 47 76 C43 74, 38 74, 34 77 Z" fill="#172A3A"/>
+    <path d="M47 67 L47 76" stroke="#F7F9FA" stroke-width="1.5"/>
+
+    <!-- Academic Star Badge -->
+    <polygon points="47,79 48.5,83 53,83 49.5,85.5 51,89.5 47,87 43,89.5 44.5,85.5 41,83 45.5,83" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Typography Group -->
+  <g transform="translate(118, 22)">
+    <!-- Brand Title -->
+    <text x="0" y="32" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-weight="900" font-size="28" fill="#172A3A" letter-spacing="1.5">FALCON</text>
+    <text x="128" y="32" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-weight="800" font-size="28" fill="#087E8B" letter-spacing="1">ENGLISH SCHOOL</text>
+    
+    <!-- Subtitle / Motto -->
+    <g transform="translate(2, 54)">
+      <!-- Amber accent pip -->
+      <circle cx="2" cy="-4" r="3" fill="#F4B942"/>
+      <text x="12" y="0" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-weight="600" font-size="11.5" fill="#5A6E7C" letter-spacing="2">BUILDING BRIGHT MINDS  •  INSPIRING LEADERS</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Gallery | Falcon English School</title>
+  <meta name="description" content="Watch school ceremony highlights, annual function performances, and student milestone videos from Falcon English School.">
+
+  <link rel="icon" type="image/png" href="assets/images/real-logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand-link" aria-label="Falcon English School Home">
+        <img src="assets/images/real-logo.png" alt="Falcon English School Logo" class="brand-logo-img">
+        <span class="brand-fes-text">FES</span>
+      </a>
+
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#facilities">Facilities</a></li>
+          <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="index.html#admissions" class="btn btn-amber nav-cta-btn">Admissions Open</a>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="assets/images/real-logo.png" alt="Falcon English School Logo" style="width: 38px; height: 38px; border-radius: 50%; object-fit: cover;">
+        <strong>FES</strong>
+      </div>
+      <button class="mobile-drawer-close">&times;</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="index.html#facilities">Facilities</a></li>
+      <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="index.html#admissions" class="btn btn-amber" style="width: 100%; margin-top: auto;">Apply for Admission</a>
+  </aside>
+
+  <main>
+    <section class="gallery-hero">
+      <div class="container text-center">
+        <span class="section-badge badge-white">School Video Archive</span>
+        <h1 style="color: #FFF; margin-bottom: 14px;">Falcon School Video Gallery</h1>
+        <p style="color: rgba(255,255,255,0.88); max-width: 660px; margin: 0 auto;">
+          Watch annual ceremony highlights, shield presentations, and memorable campus stage moments.
+        </p>
+        <div class="gallery-hero-stats">
+          <a href="gallery.html" class="gallery-stat-chip" style="color: #FFF; text-decoration: none;">&larr; Back to Photo Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-soft-white">
+      <div class="container">
+        <!-- Featured Cinema Video Player -->
+        <div class="video-stage-card">
+          <div class="video-stage-player-wrap">
+            <video id="fes-main-video-player" controls playsinline preload="metadata" poster="assets/images/gallery/event-shield-presentation.jpg">
+              <source src="assets/images/gallery/event-ceremony-highlight.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="video-stage-meta">
+            <span class="section-badge badge-amber" style="margin-bottom: 8px;">Ceremony Film</span>
+            <h2 id="fes-main-video-title" style="font-size: 1.45rem; color: var(--charcoal); margin-bottom: 6px;">
+              Annual Honour &amp; Appreciation Shield Ceremony
+            </h2>
+            <p style="font-size: 0.92rem; color: var(--charcoal-muted); margin-bottom: 0;">
+              Celebrating dedicated educators, student achievers, and Falcon English School leadership on stage.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-load-more-wrap" style="margin-top: 34px;">
+          <a href="gallery.html" class="btn btn-primary">Explore Photo Gallery &rarr;</a>
+          <a href="index.html#admissions" class="btn btn-outline-teal">Apply for Admission</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <div style="margin-bottom: 20px;">
+        <img src="assets/images/real-logo.png" alt="Falcon English School Logo" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover; margin: 0 auto 10px auto;">
+        <h3 style="color: #FFF;">FALCON ENGLISH SCHOOL</h3>
+        <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Building Bright Minds • Inspiring Future Leaders</p>
+      </div>
+      <div class="footer-bottom" style="border: none; justify-content: center; gap: 24px;">
+        <span>&copy; 2026 Falcon English School. All Rights Reserved.</span>
+        <a href="https://maps.app.goo.gl/1iGgBJ7y1USxX9F29" target="_blank" rel="noopener">Official Google Maps Location</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

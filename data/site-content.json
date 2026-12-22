@@ -1,0 +1,896 @@
+{
+  "general": {
+    "schoolName": "FALCON ENGLISH SCHOOL",
+    "tagline": "Building Bright Minds, Inspiring Future Leaders.",
+    "phone": "+92 3XX-XXXXXXX",
+    "adminHelpline": "+92 3XX-XXXXXXX (Admin)",
+    "email": "info@falconenglishschool.edu.pk",
+    "address": "Iqbal Nagar, Kuwari Colony, Manghopir, Karachi, Sindh, Pakistan",
+    "coordinates": "24.968514° N, 67.039753° E",
+    "visitingHours": "Mon – Thu: 8:00 AM – 2:00 PM | Fri: 8:00 AM – 12:30 PM | Sat: 8:00 AM – 1:30 PM",
+    "mapsUrl": "https://maps.app.goo.gl/1iGgBJ7y1USxX9F29",
+    "mapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=24.968514,67.039753",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=24.968514,67.039753&hl=en&z=16&output=embed",
+    "logo": "assets/images/real-logo.png",
+    "crestLogo": "assets/images/real-logo.png"
+  },
+  "hero": {
+    "badge": "WELCOME TO FALCON ENGLISH SCHOOL",
+    "heading": "Building Bright Minds, Inspiring Future Leaders.",
+    "description": "We empower learners with academic rigor, noble moral values, and global competencies in an inspiring, safe environment.",
+    "btn1Text": "Explore Our School",
+    "btn1Link": "#about",
+    "btn2Text": "Contact Us",
+    "btn2Link": "#contact",
+    "bgImage": "assets/images/hero-campus.jpg",
+    "card1Title": "Academic Rigor",
+    "card1Desc": "Holistic Curriculum",
+    "card2Title": "Safe & Caring",
+    "card2Desc": "Nurturing Atmosphere"
+  },
+  "about": {
+    "badge": "About Falcon English School",
+    "heading": "Nurturing Academic Excellence & Moral Character",
+    "lead": "Falcon English School is an educational institution dedicated to cultivating well-rounded, intellectually capable, and morally conscious individuals.",
+    "paragraph1": "We focus on quality education, strong academic foundations, and disciplined character development. Our curriculum blends rigorous core academics with modern teaching methodologies that nurture creative thinking and problem-solving skills.",
+    "paragraph2": "In a supportive, safe, and structured school atmosphere, our qualified educators give individual student attention, ensuring every child discovers their inner potential and builds the confidence required to lead tomorrow.",
+    "image": "assets/images/about-img.png",
+    "pillars": [
+      {
+        "title": "Quality Education",
+        "desc": "Rigorous standards with child-centered teaching methodologies."
+      },
+      {
+        "title": "Character & Discipline",
+        "desc": "Instilling moral integrity, responsibility, and respectful behavior."
+      },
+      {
+        "title": "Creative Thinking",
+        "desc": "Encouraging curiosity, logical inquiry, and innovative solutions."
+      },
+      {
+        "title": "Individual Attention",
+        "desc": "Personalized mentoring ensuring no child is left behind."
+      }
+    ]
+  },
+  "leadership": {
+    "principal": {
+      "name": "MR. NASEEM ULLAH",
+      "title": "PRINCIPAL OF FALCON ENGLISH SCHOOL",
+      "badge": "Principal",
+      "specialization": "Educational Leadership & Academic Administration",
+      "description": "Guiding academic excellence, character development, and student-centered learning methodologies across all grade levels at Falcon English School.",
+      "image": "assets/images/leadership/principal-hq.png"
+    },
+    "director": {
+      "name": "MR. SHER AHMED",
+      "title": "DIRECTOR OF FALCON ENGLISH SCHOOL",
+      "badge": "Director",
+      "specialization": "Institutional Strategy & Development",
+      "description": "Directing institutional strategy, modern campus facilities, and visionary academic standards to prepare future leaders for global success.",
+      "image": "assets/images/leadership/director-hq.png"
+    }
+  },
+  "facilities": [
+    {
+      "id": "fac-1",
+      "title": "Spacious Classrooms",
+      "category": "academic",
+      "categoryLabel": "Classrooms & Library",
+      "badge": "Active Facility",
+      "vipTag": "⭐ VIP Academic Facility",
+      "description": "Well-lit, properly ventilated learning spaces designed for collaborative study and student focus.",
+      "image": "assets/images/facilities/classrooms.jpg",
+      "icon": "classrooms"
+    },
+    {
+      "id": "fac-2",
+      "title": "Computer Learning Lab",
+      "category": "tech",
+      "categoryLabel": "Digital & Science Labs",
+      "badge": "Active Facility",
+      "vipTag": "⭐ VIP Tech Lab",
+      "description": "Dedicated computer terminals fostering digital literacy, basic coding, and educational exploration.",
+      "image": "assets/images/facilities/computer-lab.jpg",
+      "icon": "computer"
+    },
+    {
+      "id": "fac-3",
+      "title": "Science Learning Facilities",
+      "category": "tech",
+      "categoryLabel": "Digital & Science Labs",
+      "badge": "Active Facility",
+      "vipTag": "⭐ VIP Science Lab",
+      "description": "Demonstration equipment and practical experiment resources to make science intuitive and exciting.",
+      "image": "assets/images/facilities/science-lab.jpg",
+      "icon": "science"
+    },
+    {
+      "id": "fac-4",
+      "title": "Digital Learning Resources",
+      "category": "tech",
+      "categoryLabel": "Digital & Science Labs",
+      "badge": "Active Facility",
+      "vipTag": "⭐ VIP Multimedia",
+      "description": "Audio-visual aids and interactive digital teaching media to reinforce key classroom concepts.",
+      "image": "assets/images/facilities/digital-resources.jpg",
+      "icon": "digital"
+    },
+    {
+      "id": "fac-5",
+      "title": "Library & Reading Corner",
+      "category": "academic",
+      "categoryLabel": "Classrooms & Library",
+      "badge": "Active Facility",
+      "vipTag": "⭐ VIP Reading Corner",
+      "description": "Curated collection of age-appropriate books, story readers, and reference guides to foster reading habits.",
+      "image": "assets/images/facilities/library.jpg",
+      "icon": "library"
+    },
+    {
+      "id": "fac-6",
+      "title": "Clean Drinking Water",
+      "category": "wellness",
+      "categoryLabel": "Sports & Well-being",
+      "badge": "Active Facility",
+      "vipTag": "⭐ Certified Pure Water",
+      "description": "Hygienic, tested water filtration facilities providing safe, pure hydration for students and staff.",
+      "image": "assets/images/facilities/clean-water.jpg",
+      "icon": "water"
+    },
+    {
+      "id": "fac-7",
+      "title": "Safe Learning Environment",
+      "category": "wellness",
+      "categoryLabel": "Sports & Well-being",
+      "badge": "Active Facility",
+      "vipTag": "⭐ Secured Campus",
+      "description": "Supervised premises, boundary security, and disciplined entry/exit protocols for peace of mind.",
+      "image": "assets/images/facilities/safe-campus.jpg",
+      "icon": "security"
+    },
+    {
+      "id": "fac-8",
+      "title": "Sports & Physical Activities",
+      "category": "wellness",
+      "categoryLabel": "Sports & Well-being",
+      "badge": "Active Facility",
+      "vipTag": "⭐ Active Play Arena",
+      "description": "Designated open areas and equipment for physical education, team sports, and fitness routines.",
+      "image": "assets/images/facilities/sports.jpg",
+      "icon": "sports"
+    },
+    {
+      "id": "fac-9",
+      "title": "Creative Activity Spaces",
+      "category": "academic",
+      "categoryLabel": "Classrooms & Library",
+      "badge": "Active Facility",
+      "vipTag": "⭐ Creative Studio",
+      "description": "Flexible areas dedicated to artistic expression, drawing, crafts, and interactive group discussions.",
+      "image": "assets/images/facilities/creative-arts.jpg",
+      "icon": "arts"
+    },
+    {
+      "id": "fac-10",
+      "title": "Student Support & Guidance",
+      "category": "wellness",
+      "categoryLabel": "Sports & Well-being",
+      "badge": "Active Facility",
+      "vipTag": "⭐ Student Care Desk",
+      "description": "Compassionate academic mentoring and counseling to address individual student challenges.",
+      "image": "assets/images/facilities/student-guidance.jpg",
+      "icon": "guidance"
+    }
+  ],
+  "academics": [
+    {
+      "id": "prog-1",
+      "title": "Early Years Education",
+      "grade": "Pre-Primary & KG",
+      "description": "Play-based, sensory, and foundational literacy instruction introducing phonics, numbers, and social habits.",
+      "modalDesc": "Our Early Years curriculum focuses on foundational phonics, motor skills, social interaction, and numbers in a playful, nurturing setting.",
+      "icon": "early"
+    },
+    {
+      "id": "prog-2",
+      "title": "Primary Education",
+      "grade": "Grades 1 to 5",
+      "description": "Developing core literacy, numeracy, logical reasoning, and collaborative learning habits across essential academic subjects.",
+      "modalDesc": "Focuses on reading fluency, arithmetic mastery, foundational science curiosity, and moral development in an engaging classroom atmosphere.",
+      "icon": "primary"
+    },
+    {
+      "id": "prog-3",
+      "title": "Middle School Education",
+      "grade": "Grades 6 to 8",
+      "description": "Rigorous subject-specialized academic training fostering critical analysis, independent research, and secondary study readiness.",
+      "modalDesc": "Deepens conceptual mastery across sciences, mathematics, languages, and humanities, cultivating confident self-directed study habits.",
+      "icon": "middle"
+    },
+    {
+      "id": "prog-4",
+      "title": "English Language Development",
+      "grade": "All Grades",
+      "description": "Intensive phonetic foundations, vocabulary building, grammar proficiency, and expressive spoken communication.",
+      "modalDesc": "Daily language lab practice, storytelling, vocabulary enrichment, and public speaking routines to cultivate natural fluency.",
+      "icon": "english"
+    },
+    {
+      "id": "prog-5",
+      "title": "Mathematics Foundation",
+      "grade": "Grades 1 to 8",
+      "description": "Step-by-step conceptual mastery in mental arithmetic, algebra, geometry, and real-world mathematical problem-solving.",
+      "modalDesc": "Builds sharp mental math skills, structured reasoning, and quantitative problem-solving without rote memorization.",
+      "icon": "math"
+    },
+    {
+      "id": "prog-6",
+      "title": "General Science",
+      "grade": "Primary & Middle",
+      "description": "Hands-on experimental learning in biology, chemistry, and physics principles that spark scientific inquiry.",
+      "modalDesc": "Integrates interactive lab demonstrations, nature studies, and scientific inquiry to cultivate curiosity and analytical thinking.",
+      "icon": "science"
+    },
+    {
+      "id": "prog-7",
+      "title": "Computer & Digital Education",
+      "grade": "Grades 1 to 8",
+      "description": "Hands-on keyboarding, office productivity, digital ethics, internet safety, and algorithmic problem-solving for modern youth.",
+      "modalDesc": "Equips learners with essential technology fluency, productivity software skills, and logical problem-solving in a structured environment.",
+      "icon": "computer"
+    },
+    {
+      "id": "prog-8",
+      "title": "Islamic Studies & Moral Values",
+      "grade": "All Grades",
+      "description": "Comprehensive instruction in Quranic recitation (Nazra), Islamic values, respectful manners, and civic responsibility.",
+      "modalDesc": "Emphasizes genuine character building, universal ethics, compassion, and respect rooted in authentic moral teachings.",
+      "icon": "islamic"
+    },
+    {
+      "id": "prog-9",
+      "title": "Creative Arts & Activities",
+      "grade": "All Grades",
+      "description": "Drawing, painting, model craft, and creative presentation workshops that stimulate self-expression and imaginative design.",
+      "modalDesc": "Inspires artistic innovation, design appreciation, and emotional expression through guided drawing, crafts, and exhibition displays.",
+      "icon": "arts"
+    },
+    {
+      "id": "prog-10",
+      "title": "Communication & Leadership Skills",
+      "grade": "Primary & Middle",
+      "description": "Structured opportunities in public speaking, morning assembly conduction, debate, and collaborative project leadership.",
+      "modalDesc": "Builds poise, articulacy, teamwork, and proactive decision-making skills to groom future community and professional leaders.",
+      "icon": "leadership"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-p1",
+      "type": "parent",
+      "name": "Muhammad Riaz",
+      "role": "Parent of Grade 4 Student",
+      "quote": "The academic discipline and personal care shown by the teachers at Falcon English School have made a tremendous difference in my son's reading confidence and moral manners.",
+      "stars": 5,
+      "avatar": "MR"
+    },
+    {
+      "id": "rev-p2",
+      "type": "parent",
+      "name": "Shahida Akhtar",
+      "role": "Parent of Grade 2 Student",
+      "quote": "We appreciate how approachable the administration and teachers are. They focus on character building just as much as science and math. A truly safe environment.",
+      "stars": 5,
+      "avatar": "SA"
+    },
+    {
+      "id": "rev-p3",
+      "type": "parent",
+      "name": "Tariq Khan",
+      "role": "Parent of Grade 6 Student",
+      "quote": "Falcon English School provides a modern learning environment with strict discipline and high educational standards. My daughter looks forward to attending school every single day.",
+      "stars": 5,
+      "avatar": "TK"
+    },
+    {
+      "id": "rev-p4",
+      "type": "parent",
+      "name": "Abdul Basit",
+      "role": "Parent of Grade 5 Student",
+      "quote": "The individual attention given to each student in small classroom groups ensures no child is left behind. My son has shown remarkable improvement in mathematics and English grammar.",
+      "stars": 5,
+      "avatar": "AB"
+    },
+    {
+      "id": "rev-p5",
+      "type": "parent",
+      "name": "Farzana Naz",
+      "role": "Parent of Grade 1 Student",
+      "quote": "The campus security protocols, clean filtered drinking water, and organized pickup timings give parents complete peace of mind. Truly a commendable educational institution.",
+      "stars": 5,
+      "avatar": "FN"
+    },
+    {
+      "id": "rev-p6",
+      "type": "parent",
+      "name": "Kamran Anwar",
+      "role": "Parent of Grade 7 Student",
+      "quote": "Parent-Teacher Meetings are always constructive and detailed. The leadership of Principal Naseem Ullah and Director Sher Ahmed reflects high standards and integrity.",
+      "stars": 5,
+      "avatar": "KA"
+    },
+    {
+      "id": "rev-s1",
+      "type": "student",
+      "name": "Ali Hassan",
+      "role": "Grade 7 Student",
+      "quote": "Our science experiments and computer classes are my favorite part of the week. The teachers explain difficult concepts in a way that makes studying exciting and easy to grasp.",
+      "stars": 5,
+      "avatar": "AH"
+    },
+    {
+      "id": "rev-s2",
+      "type": "student",
+      "name": "Fatima Zahra",
+      "role": "Grade 5 Student",
+      "quote": "I love participating in the annual speech competition and reading in our school library. My English teachers always encourage me to speak with confidence and pride.",
+      "stars": 5,
+      "avatar": "FZ"
+    },
+    {
+      "id": "rev-s3",
+      "type": "student",
+      "name": "Usman Bilal",
+      "role": "Grade 8 Student",
+      "quote": "The classroom atmosphere is very supportive and friendly. Teachers give everyone individual attention and help us whenever we have questions or need extra guidance.",
+      "stars": 5,
+      "avatar": "UB"
+    },
+    {
+      "id": "rev-s4",
+      "type": "student",
+      "name": "Zainab Malik",
+      "role": "Grade 6 Student",
+      "quote": "Our computer lab sessions taught me how to research topics safely and create digital presentations. Falcon English School makes learning modern and fun.",
+      "stars": 5,
+      "avatar": "ZM"
+    },
+    {
+      "id": "rev-s5",
+      "type": "student",
+      "name": "Hamza Asif",
+      "role": "Grade 7 Student",
+      "quote": "Sports Day and science project exhibitions are the events I look forward to most! We learn teamwork, discipline, and healthy competition alongside our classmates.",
+      "stars": 5,
+      "avatar": "HA"
+    },
+    {
+      "id": "rev-s6",
+      "type": "student",
+      "name": "Ayesha Rehman",
+      "role": "Grade 8 Student",
+      "quote": "The teachers at Falcon English School treat us with utmost respect. They teach us moral values, discipline, and how to be responsible young citizens.",
+      "stars": 5,
+      "avatar": "AR"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-video-1",
+      "title": "Annual Honour & Appreciation Shield Ceremony",
+      "category": "events",
+      "categoryLabel": "Ceremony Video",
+      "mediaType": "video",
+      "featured": "wide",
+      "image": "assets/images/gallery/event-ceremony-highlight.mp4",
+      "poster": "assets/images/gallery/event-shield-presentation.jpg"
+    },
+    {
+      "id": "gal-ptm-1",
+      "title": "Parent & Student at Midterm Result PTM Frame",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "featured": "tall",
+      "image": "assets/images/gallery/ptm-parent-student-frame.jpg"
+    },
+    {
+      "id": "gal-ptm-2",
+      "title": "Scholars Celebrating Midterm Results at PTM",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "featured": "wide",
+      "image": "assets/images/gallery/ptm-students-group-frame.jpg"
+    },
+    {
+      "id": "gal-ptm-3",
+      "title": "Proud Parent & Young Learners at PTM Booth",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "image": "assets/images/gallery/ptm-father-kids-frame.jpg"
+    },
+    {
+      "id": "gal-ptm-4",
+      "title": "Family Engagement & Midterm Progress Review",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "image": "assets/images/gallery/ptm-family-visit.jpg"
+    },
+    {
+      "id": "gal-ptm-5",
+      "title": "Young Achiever PTM Keepsake Portrait",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "image": "assets/images/gallery/ptm-young-achiever.jpg"
+    },
+    {
+      "id": "gal-ptm-6",
+      "title": "KG-1 Buds Shining at Parents-Teachers Meeting",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "image": "assets/images/gallery/ptm-kg1-buds.jpg"
+    },
+    {
+      "id": "gal-ptm-7",
+      "title": "Early Years Scholar — Midterm Result Day",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "image": "assets/images/gallery/ptm-junior-scholar.jpg"
+    },
+    {
+      "id": "gal-ptm-8",
+      "title": "Primary Student at PTM Celebration Frame",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "image": "assets/images/gallery/ptm-senior-student.jpg"
+    },
+    {
+      "id": "gal-ptm-9",
+      "title": "Top Achievers Awarded Result Certificates",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "featured": "wide",
+      "image": "assets/images/gallery/ptm-certificates-stage.jpg"
+    },
+    {
+      "id": "gal-ptm-10",
+      "title": "Class Certificate & Progress Card Distribution",
+      "category": "ptm",
+      "categoryLabel": "PTM & Results",
+      "image": "assets/images/gallery/ptm-class-certificates.jpg"
+    },
+    {
+      "id": "gal-evt-1",
+      "title": "Grand Annual Function Stage & Student Performers",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "featured": "wide",
+      "image": "assets/images/gallery/event-grand-stage-panorama.jpg"
+    },
+    {
+      "id": "gal-evt-2",
+      "title": "School Leadership & Chief Guest on Stage",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-leadership-duo.jpg"
+    },
+    {
+      "id": "gal-evt-3",
+      "title": "Educator Honour & Appreciation Shield",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-shield-presentation.jpg"
+    },
+    {
+      "id": "gal-evt-4",
+      "title": "Students Presenting Moral & Social Messages",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-stage-placard-walk.jpg"
+    },
+    {
+      "id": "gal-evt-5",
+      "title": "I Am Your Tomorrow — Student Stage Message",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/stage-placards.jpg"
+    },
+    {
+      "id": "gal-evt-6",
+      "title": "Annual Ceremony & Student Oratory",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/stage-speech-1.jpg"
+    },
+    {
+      "id": "gal-evt-7",
+      "title": "Young Speaker Addressing School Audience",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/stage-speech-2.jpg"
+    },
+    {
+      "id": "gal-evt-8",
+      "title": "Keynote Address at Falcon Auditorium",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-keynote-address.jpg"
+    },
+    {
+      "id": "gal-evt-9",
+      "title": "Parents & Distinguished Guests in Auditorium",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-auditorium-parents.jpg"
+    },
+    {
+      "id": "gal-evt-10",
+      "title": "Faculty & Guest Panel Discussion",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-panel-discussion.jpg"
+    },
+    {
+      "id": "gal-evt-11",
+      "title": "Excellence Award Presentation to Faculty",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-faculty-award.jpg"
+    },
+    {
+      "id": "gal-evt-12",
+      "title": "English Language Course Seminar & Team",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "featured": "tall",
+      "image": "assets/images/gallery/event-english-course-launch.jpg"
+    },
+    {
+      "id": "gal-evt-13",
+      "title": "Leadership & Honoured Guests at Seminar",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-guest-dignitaries.jpg"
+    },
+    {
+      "id": "gal-evt-14",
+      "title": "Motivational Academic Seminar on Stage",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-auditorium-speech.jpg"
+    },
+    {
+      "id": "gal-evt-15",
+      "title": "Community Leader & School Award Moment",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-community-honour.jpg"
+    },
+    {
+      "id": "gal-evt-16",
+      "title": "Distinguished Guests & Administration Group",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-guests-group.jpg"
+    },
+    {
+      "id": "gal-evt-17",
+      "title": "Administration & Senior Faculty on Stage",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-team-stage.jpg"
+    },
+    {
+      "id": "gal-evt-18",
+      "title": "Guest Speaker Addressing Faculty & Parents",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-guest-address.jpg"
+    },
+    {
+      "id": "gal-evt-19",
+      "title": "Spoken English & Language Development Team",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-english-program-team.jpg"
+    },
+    {
+      "id": "gal-evt-20",
+      "title": "Honouring Dedicated Teachers on Stage",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-teachers-honour.jpg"
+    },
+    {
+      "id": "gal-evt-21",
+      "title": "Falcon English Language Program Showcase",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-course-highlight.jpg"
+    },
+    {
+      "id": "gal-evt-22",
+      "title": "Special Tribute & Shield Award Ceremony",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-stage-tribute.jpg"
+    },
+    {
+      "id": "gal-evt-23",
+      "title": "Management & Academic Leadership Recognition",
+      "category": "events",
+      "categoryLabel": "Ceremonies & Stage",
+      "image": "assets/images/gallery/event-management-award.jpg"
+    },
+    {
+      "id": "gal-eco-1",
+      "title": "Hands-On Sapling Plantation Drive with Students",
+      "category": "eco",
+      "categoryLabel": "Green & Awareness",
+      "featured": "wide",
+      "image": "assets/images/gallery/eco-plantation-drive.jpg"
+    },
+    {
+      "id": "gal-eco-2",
+      "title": "Young Eco-Ambassadors with Green Sapling",
+      "category": "eco",
+      "categoryLabel": "Green & Awareness",
+      "image": "assets/images/gallery/eco-green-ambassadors.jpg"
+    },
+    {
+      "id": "gal-eco-3",
+      "title": "Students Promoting Tree Plantation & Clean Earth",
+      "category": "eco",
+      "categoryLabel": "Green & Awareness",
+      "image": "assets/images/gallery/eco-girls-plantation.jpg"
+    },
+    {
+      "id": "gal-eco-4",
+      "title": "Indoor Greenery & Nature Care Workshop",
+      "category": "eco",
+      "categoryLabel": "Green & Awareness",
+      "image": "assets/images/gallery/eco-classroom-garden.jpg"
+    },
+    {
+      "id": "gal-eco-5",
+      "title": "Healthy Youth & Clean Campus Awareness Drive",
+      "category": "eco",
+      "categoryLabel": "Green & Awareness",
+      "image": "assets/images/gallery/eco-health-awareness.jpg"
+    },
+    {
+      "id": "gal-cel-1",
+      "title": "14th August Independence Day Celebration",
+      "category": "celebrations",
+      "categoryLabel": "14 Aug & Pride",
+      "featured": "wide",
+      "image": "assets/images/gallery/independence-day-girls.jpg"
+    },
+    {
+      "id": "gal-cel-2",
+      "title": "Jashn-e-Azadi Student Festivities",
+      "category": "celebrations",
+      "categoryLabel": "14 Aug & Pride",
+      "image": "assets/images/gallery/independence-day-students.jpg"
+    },
+    {
+      "id": "gal-cel-3",
+      "title": "Patriotic Spirit — Early Years",
+      "category": "celebrations",
+      "categoryLabel": "14 Aug & Pride",
+      "image": "assets/images/gallery/independence-day-portrait.jpg"
+    },
+    {
+      "id": "gal-cel-4",
+      "title": "Young Falconian Celebrating Independence Day",
+      "category": "celebrations",
+      "categoryLabel": "14 Aug & Pride",
+      "image": "assets/images/gallery/independence-day-boy-cap.jpg"
+    },
+    {
+      "id": "gal-cel-5",
+      "title": "Early Years Independence Day Showcase",
+      "category": "celebrations",
+      "categoryLabel": "14 Aug & Pride",
+      "image": "assets/images/gallery/independence-day-group-wide.jpg"
+    },
+    {
+      "id": "gal-cls-1",
+      "title": "Falcon English School Assembly & Faculty",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "featured": "wide",
+      "image": "assets/images/gallery/campus-group.jpg"
+    },
+    {
+      "id": "gal-cls-2",
+      "title": "Interactive Classroom Instruction",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/classroom-lecture-1.jpg"
+    },
+    {
+      "id": "gal-cls-3",
+      "title": "Concept Clarity & Academic Focus",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/classroom-lecture-2.jpg"
+    },
+    {
+      "id": "gal-cls-4",
+      "title": "Pair Reading & Early Literacy Practice",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/classroom-lecture-3.jpg"
+    },
+    {
+      "id": "gal-cls-5",
+      "title": "Montessori Activity & Smart Screen Learning",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/montessori-smart-tv.jpg"
+    },
+    {
+      "id": "gal-cls-6",
+      "title": "Falconians Group Photo in Main Hall",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "featured": "wide",
+      "image": "assets/images/gallery/campus-group-hall.jpg"
+    },
+    {
+      "id": "gal-cls-7",
+      "title": "Youngest Falconian in Full Uniform",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "featured": "tall",
+      "image": "assets/images/gallery/campus-little-falcon.jpg"
+    },
+    {
+      "id": "gal-cls-8",
+      "title": "Students at Campus Sports & Play Court",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-sports-court.jpg"
+    },
+    {
+      "id": "gal-cls-9",
+      "title": "Montessori & Prep Scholars Seated Together",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-early-years-row.jpg"
+    },
+    {
+      "id": "gal-cls-10",
+      "title": "Disciplined Students in Morning Session",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-senior-boys.jpg"
+    },
+    {
+      "id": "gal-cls-11",
+      "title": "Students Attentive During Campus Briefing",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-assembly-sitting.jpg"
+    },
+    {
+      "id": "gal-cls-12",
+      "title": "Interactive Student & Parent Hall Gathering",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-hall-gathering.jpg"
+    },
+    {
+      "id": "gal-cls-13",
+      "title": "Principal & Faculty Classroom Inspection",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-classroom-visit.jpg"
+    },
+    {
+      "id": "gal-cls-14",
+      "title": "Faculty Classroom Briefing & Guidance",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-teacher-briefing.jpg"
+    },
+    {
+      "id": "gal-cls-15",
+      "title": "Middle School Students in Academic Session",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-middle-boys.jpg"
+    },
+    {
+      "id": "gal-cls-16",
+      "title": "Focused Scholars in School Uniform",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-boys-portrait.jpg"
+    },
+    {
+      "id": "gal-cls-17",
+      "title": "Engaged Classroom Learning Environment",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-classroom-attentive.jpg"
+    },
+    {
+      "id": "gal-cls-18",
+      "title": "Leadership Interacting with Classroom Students",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/campus-leadership-visit.jpg"
+    },
+    {
+      "id": "gal-cls-19",
+      "title": "Proud Falconian at School Ceremony",
+      "category": "classrooms",
+      "categoryLabel": "Classrooms & Campus",
+      "image": "assets/images/gallery/student-portrait.jpg"
+    },
+    {
+      "id": "gal-cls-20",
+      "title": "Admissions Open — Play Group to Matric",
+      "category": "classrooms",
+      "categoryLabel": "Admissions & Campus",
+      "image": "assets/images/gallery/admissions-banner.jpg"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "title": "Annual Prize Distribution Ceremony",
+      "date": "Upcoming Academic Session",
+      "category": "Ceremony",
+      "description": "Celebrating top academic performers, athletic champions, and exemplary student conduct with parents and faculty.",
+      "image": "assets/images/school-event.jpg"
+    },
+    {
+      "id": "evt-2",
+      "title": "Annual Sports Day & Athletics Meet",
+      "date": "Spring Term",
+      "category": "Sports",
+      "description": "Track races, relay competitions, physical fitness drills, and team games emphasizing sportsmanship and fitness.",
+      "image": "assets/images/sports.jpg"
+    },
+    {
+      "id": "evt-3",
+      "title": "Inter-Class Science & Art Exhibition",
+      "date": "Winter Term",
+      "category": "Academic",
+      "description": "Student projects exhibiting scientific models, creative artworks, and computer presentations for parents and visitors.",
+      "image": "assets/images/art-creative.jpg"
+    }
+  ],
+  "admissions": {
+    "heading": "Admissions Open at Falcon English School!",
+    "description": "Give your child the opportunity to learn, grow, and build a brighter future with Falcon English School. Academic excellence, noble moral values, and global competencies.",
+    "helpline": "+92 3XX-XXXXXXX (Admin Desk)",
+    "steps": [
+      {
+        "num": "1",
+        "title": "Submit Inquiry",
+        "desc": "Complete online form or visit admin desk"
+      },
+      {
+        "num": "2",
+        "title": "Assessment & Visit",
+        "desc": "Short age-appropriate readiness review"
+      },
+      {
+        "num": "3",
+        "title": "Final Enrollment",
+        "desc": "Submit docs and welcome your child"
+      }
+    ],
+    "requiredDocs": [
+      "Birth Certificate / B-Form",
+      "4 Passport Photos",
+      "School Leaving Certificate",
+      "Parent CNIC"
+    ]
+  }
+}

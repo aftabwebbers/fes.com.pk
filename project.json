@@ -1,0 +1,16 @@
+{
+  "projectId": "prj_vpNIVIRplpwIX60n4dRyOgMXiF66",
+  "orgId": "team_j6hAFFxkI2fYWumgcjZyJrvu",
+  "projectName": "fes",
+  "settings": {
+    "createdAt": 1795795094767,
+    "framework": "node",
+    "devCommand": null,
+    "installCommand": null,
+    "buildCommand": null,
+    "outputDirectory": null,
+    "rootDirectory": null,
+    "directoryListing": false,
+    "nodeVersion": "26.x"
+  }
+}

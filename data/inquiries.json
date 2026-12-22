@@ -1,0 +1,32 @@
+[
+  {
+    "id": "inq-1795448681659",
+    "timestamp": "2026-11-23T15:44:41.659Z",
+    "studentName": "Bilal Siddiqui",
+    "parentName": "Siddiqui Sahib",
+    "grade": "Grade 6",
+    "phone": "0333-1122334",
+    "message": "Inquiring about syllabus and sports facilities",
+    "status": "new"
+  },
+  {
+    "id": "inq-101",
+    "timestamp": "2026-11-21T10:15:00.000Z",
+    "studentName": "Hamza Tariq",
+    "parentName": "Tariq Mahmood",
+    "grade": "Grade 4",
+    "phone": "0300-1234567",
+    "message": "Seeking admission in Grade 4. Want details regarding fee structure and transport.",
+    "status": "new"
+  },
+  {
+    "id": "inq-102",
+    "timestamp": "2026-11-22T14:30:00.000Z",
+    "studentName": "Areeba Khan",
+    "parentName": "Naveed Khan",
+    "grade": "Kindergarten (KG)",
+    "phone": "0321-9876543",
+    "message": "Interested in KG morning shift. Looking forward to campus visit.",
+    "status": "contacted"
+  }
+]

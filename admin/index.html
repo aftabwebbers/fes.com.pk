@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMS Dashboard | Falcon English School</title>
+  <link rel="icon" type="image/png" href="/assets/images/real-logo.png">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+  <!-- ================= LOGIN SCREEN ================= -->
+  <div id="login-screen">
+    <div class="login-card">
+      <img src="/assets/images/real-logo.png" alt="Falcon English School Logo" class="login-logo" style="border-radius: 50%; object-fit: cover;">
+      <h2>FALCON ENGLISH SCHOOL</h2>
+      <p>Official Website Content Management System</p>
+
+      <form id="login-form">
+        <div class="form-group" style="text-align: left;">
+          <label class="form-label" for="login-username">Admin Username</label>
+          <input type="text" id="login-username" class="form-control" value="admin" required autocomplete="username">
+        </div>
+        <div class="form-group" style="text-align: left;">
+          <label class="form-label" for="login-password">Admin Password</label>
+          <input type="password" id="login-password" class="form-control" placeholder="Enter password (e.g. kamran123)" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px; margin-top: 8px;">
+          Sign In to Dashboard ➔
+        </button>
+        <div style="margin-top: 18px; font-size: 0.78rem; color: #94A3B8;">
+          Admin Password: <code>kamran123</code> (Editable in Settings)
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= MAIN DASHBOARD APPLICATION ================= -->
+  <div class="app-container" id="app-container" style="display: none;">
+
+    <!-- SIDEBAR -->
+    <aside class="app-sidebar">
+      <div class="sidebar-header">
+        <img src="/assets/images/real-logo.png" alt="Falcon English School Logo" class="sidebar-logo" style="border-radius: 50%; object-fit: cover;">
+        <div>
+          <div class="sidebar-title">FALCON CMS</div>
+          <div class="sidebar-subtitle">Content Manager</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <button class="nav-btn active" data-tab="tab-overview">
+          <span class="nav-icon">📊</span> Overview
+        </button>
+        <button class="nav-btn" data-tab="tab-inquiries">
+          <span class="nav-icon">📬</span> Inquiries Inbox
+          <span class="nav-badge" id="sidebar-inquiry-badge">0</span>
+        </button>
+
+        <div class="nav-section-label">Website Sections</div>
+        <button class="nav-btn" data-tab="tab-general">
+          <span class="nav-icon">🏫</span> General & Brand
+        </button>
+        <button class="nav-btn" data-tab="tab-hero">
+          <span class="nav-icon">🚀</span> Hero Section
+        </button>
+        <button class="nav-btn" data-tab="tab-about">
+          <span class="nav-icon">📖</span> About School
+        </button>
+        <button class="nav-btn" data-tab="tab-leadership">
+          <span class="nav-icon">🎖️</span> Leadership
+        </button>
+        <button class="nav-btn" data-tab="tab-facilities">
+          <span class="nav-icon">🏢</span> School Facilities
+        </button>
+        
+        <button class="nav-btn" data-tab="tab-reviews">
+          <span class="nav-icon">⭐</span> Reviews & Testimonials
+        </button>
+        <button class="nav-btn" data-tab="tab-gallery">
+          <span class="nav-icon">🖼️</span> School Gallery
+        </button>
+        <button class="nav-btn" data-tab="tab-events">
+          <span class="nav-icon">📅</span> Events & Activities
+        </button>
+        <button class="nav-btn" data-tab="tab-admissions">
+          <span class="nav-icon">📝</span> Admissions Config
+        </button>
+        <button class="nav-btn" data-tab="tab-location">
+          <span class="nav-icon">📍</span> Location & Timings
+        </button>
+
+        <div class="nav-section-label">Tools</div>
+        <button class="nav-btn" data-tab="tab-system">
+          <span class="nav-icon">💾</span> Backups & Settings
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-info">
+          <div class="user-avatar">A</div>
+          <div class="user-meta">
+            <span>Administrator</span>
+            <small>FES Staff</small>
+          </div>
+        </div>
+        <button id="btn-logout" class="btn btn-outline btn-sm" style="color: #FFF; border-color: rgba(255,255,255,0.2);" title="Logout">
+          🚪
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <main class="app-main">
+      <!-- Top Header -->
+      <header class="top-header">
+        <div class="header-left">
+          <h1 id="page-heading">Dashboard Overview</h1>
+          <p id="page-subheading">Manage all dynamic content and inquiries for Falcon English School</p>
+        </div>
+        <div class="header-actions">
+          <span class="save-indicator" id="save-status">
+            <span>●</span> All changes saved live
+          </span>
+          <a href="/" target="_blank" class="btn btn-outline btn-sm" title="Open live website in new tab">
+            👁️ View Live Website ↗
+          </a>
+          <button id="btn-global-save" class="btn btn-primary btn-sm">
+            💾 Save All Changes
+          </button>
+        </div>
+      </header>
+
+      <!-- Content Container -->
+      <div class="content-body">
+
+        <!-- ================= TAB 1: OVERVIEW ================= -->
+        <div id="tab-overview" class="tab-pane active">
+          <!-- Stats Grid -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">📬</div>
+              <div>
+                <div class="stat-val" id="stat-inquiries">0</div>
+                <div class="stat-label">Admission Inquiries</div>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🏢</div>
+              <div class="stat-val" id="stat-facilities">10</div>
+              <div class="stat-label">Active Facilities</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">📚</div>
+              <div class="stat-val" id="stat-programs">10</div>
+              <div class="stat-label">Academic Programs</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">⭐</div>
+              <div class="stat-val" id="stat-reviews">12</div>
+              <div class="stat-label">Client Reviews</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🖼️</div>
+              <div class="stat-val" id="stat-photos">8</div>
+              <div class="stat-label">Gallery Photos</div>
+            </div>
+          </div>
+
+          <!-- Quick Shortcuts -->
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Quick Content Management Shortcuts</h3>
+                <p class="card-subtitle">Direct access to frequently edited website sections</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+              <button class="btn btn-outline btn-jump" data-target="tab-inquiries">📬 View New Inquiries</button>
+              <button class="btn btn-outline btn-jump" data-target="tab-reviews">⭐ Add / Edit Reviews</button>
+              <button class="btn btn-outline btn-jump" data-target="tab-facilities">🏢 Manage Facilities</button>
+              <button class="btn btn-outline btn-jump" data-target="tab-gallery">🖼️ Upload Gallery Photos</button>
+              <button class="btn btn-outline btn-jump" data-target="tab-leadership">🎖️ Update Leadership Bio</button>
+              <button class="btn btn-outline btn-jump" data-target="tab-general">🏫 Edit School Contact Info</button>
+            </div>
+          </div>
+
+          <!-- Recent Inquiries Box -->
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Latest Admission Inquiries</h3>
+                <p class="card-subtitle">Recent applications submitted through the online inquiry form</p>
+              </div>
+              <button class="btn btn-sm btn-primary btn-jump" data-target="tab-inquiries">View All Inquiries ➔</button>
+            </div>
+            <div class="data-table-wrapper">
+              <table class="data-table" id="overview-inquiries-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Student Name</th>
+                    <th>Parent / Guardian</th>
+                    <th>Class</th>
+                    <th>Phone</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td colspan="6" style="text-align: center;">Loading inquiries...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 2: INQUIRIES INBOX ================= -->
+        <div id="tab-inquiries" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Admissions Inquiries Inbox</h3>
+                <p class="card-subtitle">Review, update status, and manage incoming applications</p>
+              </div>
+              <div style="display: flex; gap: 10px;">
+                <select id="filter-inquiry-status" class="form-control" style="width: auto; padding: 6px 12px;">
+                  <option value="all">All Inquiries</option>
+                  <option value="new">New / Uncontacted</option>
+                  <option value="contacted">Contacted</option>
+                  <option value="enrolled">Enrolled</option>
+                </select>
+                <button id="btn-refresh-inquiries" class="btn btn-outline btn-sm">🔄 Refresh</button>
+              </div>
+            </div>
+            <div class="data-table-wrapper">
+              <table class="data-table" id="inquiries-full-table">
+                <thead>
+                  <tr>
+                    <th>Timestamp</th>
+                    <th>Student Name</th>
+                    <th>Parent / Guardian</th>
+                    <th>Class</th>
+                    <th>Contact Phone</th>
+                    <th>Message / Notes</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="inquiries-list-tbody">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 3: GENERAL & BRAND ================= -->
+        <div id="tab-general" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">School Identity & Contact Information</h3>
+                <p class="card-subtitle">Affects header, footer, contact page, and school banners</p>
+              </div>
+              <button class="btn btn-primary btn-sm btn-save-tab" data-section="general">Save General Info</button>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="gen-school-name">School Official Name</label>
+                <input type="text" id="gen-school-name" class="form-control" value="FALCON ENGLISH SCHOOL">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="gen-tagline">School Motto / Tagline</label>
+                <input type="text" id="gen-tagline" class="form-control" value="Building Bright Minds, Inspiring Future Leaders.">
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="form-group">
+                <label class="form-label" for="gen-phone">Admissions Phone / Mobile</label>
+                <input type="text" id="gen-phone" class="form-control" value="+92 3XX-XXXXXXX">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="gen-admin-helpline">Admin Helpline Label</label>
+                <input type="text" id="gen-admin-helpline" class="form-control" value="+92 3XX-XXXXXXX (Admin)">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="gen-email">Official Email Address</label>
+                <input type="email" id="gen-email" class="form-control" value="info@falconenglishschool.edu.pk">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="gen-address">Campus Full Address</label>
+              <input type="text" id="gen-address" class="form-control" value="Iqbal Nagar, Kuwari Colony, Manghopir, Karachi, Sindh, Pakistan">
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="gen-visiting-hours">Campus Visiting & Office Hours</label>
+                <input type="text" id="gen-visiting-hours" class="form-control" value="Mon – Thu: 8:00 AM – 2:00 PM | Fri: 8:00 AM – 12:30 PM | Sat: 8:00 AM – 1:30 PM">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="gen-coordinates">GPS Coordinates</label>
+                <input type="text" id="gen-coordinates" class="form-control" value="24.968514° N, 67.039753° E">
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="gen-maps-url">Google Maps URL (Official Location)</label>
+                <input type="text" id="gen-maps-url" class="form-control" value="https://maps.app.goo.gl/1iGgBJ7y1USxX9F29">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="gen-directions-url">Get Driving Directions URL</label>
+                <input type="text" id="gen-directions-url" class="form-control" value="https://www.google.com/maps/dir/?api=1&destination=24.968514,67.039753">
+              </div>
+            </div>
+
+            <!-- Logo Upload -->
+            <div class="form-group">
+              <label class="form-label">School Logo / Crest Image</label>
+              <div style="display: flex; gap: 16px; align-items: center;">
+                <img id="preview-gen-logo" src="../assets/images/fes-logo.svg" alt="Logo Preview" style="width: 60px; height: 60px; background: #EEE; border-radius: 8px; padding: 4px; border: 1px solid #CCC;">
+                <div>
+                  <button type="button" class="btn btn-outline btn-sm btn-upload-trigger" data-target-input="input-gen-logo">
+                    📷 Upload New Logo
+                  </button>
+                  <input type="file" id="input-gen-logo" class="image-upload-input" accept="image/*" data-preview="preview-gen-logo" data-val-field="val-gen-logo">
+                  <input type="hidden" id="val-gen-logo" value="assets/images/fes-logo.svg">
+                  <small style="display: block; color: var(--charcoal-muted); margin-top: 4px;">Recommended: SVG or high-resolution PNG with transparent background</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 4: HERO SECTION ================= -->
+        <div id="tab-hero" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Homepage Hero Banner Content</h3>
+                <p class="card-subtitle">The first section visitors see when opening the website</p>
+              </div>
+              <button class="btn btn-primary btn-sm btn-save-tab" data-section="hero">Save Hero Section</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="hero-badge">Welcome Badge Text</label>
+              <input type="text" id="hero-badge" class="form-control" value="WELCOME TO FALCON ENGLISH SCHOOL">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="hero-heading">Main Heading (Hero Title)</label>
+              <input type="text" id="hero-heading" class="form-control" value="Building Bright Minds, Inspiring Future Leaders.">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="hero-desc">Hero Description Paragraph</label>
+              <textarea id="hero-desc" class="form-control" rows="3">We empower learners with academic rigor, noble moral values, and global competencies in an inspiring, safe environment.</textarea>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="hero-btn1-text">Button 1 Text</label>
+                <input type="text" id="hero-btn1-text" class="form-control" value="Explore Our School">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="hero-btn1-link">Button 1 Link Target</label>
+                <input type="text" id="hero-btn1-link" class="form-control" value="#about">
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="hero-btn2-text">Button 2 Text</label>
+                <input type="text" id="hero-btn2-text" class="form-control" value="Contact Us">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="hero-btn2-link">Button 2 Link Target</label>
+                <input type="text" id="hero-btn2-link" class="form-control" value="#contact">
+              </div>
+            </div>
+
+            <!-- Hero Background Image -->
+            <div class="form-group">
+              <label class="form-label">Hero Background Campus Photo</label>
+              <div style="display: flex; gap: 16px; align-items: center;">
+                <img id="preview-hero-bg" src="../assets/images/hero-campus.jpg" alt="Hero BG Preview" style="width: 140px; height: 80px; object-fit: cover; border-radius: 8px; border: 1px solid #CCC;">
+                <div>
+                  <button type="button" class="btn btn-outline btn-sm btn-upload-trigger" data-target-input="input-hero-bg">
+                    🖼️ Change Background Photo
+                  </button>
+                  <input type="file" id="input-hero-bg" class="image-upload-input" accept="image/*" data-preview="preview-hero-bg" data-val-field="val-hero-bg">
+                  <input type="hidden" id="val-hero-bg" value="assets/images/hero-campus.jpg">
+                  <small style="display: block; color: var(--charcoal-muted); margin-top: 4px;">High resolution 1920x1080 campus photo recommended</small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Hero Cards -->
+            <div class="form-grid-2" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+              <div class="form-group">
+                <label class="form-label">Floating Card 1 (Title & Subtitle)</label>
+                <input type="text" id="hero-card1-title" class="form-control" value="Academic Rigor" style="margin-bottom: 6px;">
+                <input type="text" id="hero-card1-desc" class="form-control" value="Holistic Curriculum">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Floating Card 2 (Title & Subtitle)</label>
+                <input type="text" id="hero-card2-title" class="form-control" value="Safe & Caring" style="margin-bottom: 6px;">
+                <input type="text" id="hero-card2-desc" class="form-control" value="Nurturing Atmosphere">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 5: ABOUT US ================= -->
+        <div id="tab-about" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">About Falcon English School</h3>
+                <p class="card-subtitle">School philosophy, methodology, and core values</p>
+              </div>
+              <button class="btn btn-primary btn-sm btn-save-tab" data-section="about">Save About Section</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="about-heading">Section Main Heading</label>
+              <input type="text" id="about-heading" class="form-control" value="Nurturing Academic Excellence & Moral Character">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="about-lead">Introduction Lead Text</label>
+              <textarea id="about-lead" class="form-control" rows="2">At Falcon English School, we believe that education extends far beyond textbooks. Our mission is to prepare students to thrive academically, morally, and socially in an increasingly interconnected world.</textarea>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="about-p1">First Paragraph</label>
+                <textarea id="about-p1" class="form-control" rows="4">We focus on quality education, strong academic foundations, and disciplined character development. Our curriculum blends rigorous core academics with modern teaching methodologies that nurture creative thinking and problem-solving skills.</textarea>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="about-p2">Second Paragraph</label>
+                <textarea id="about-p2" class="form-control" rows="4">In a supportive, safe, and structured school atmosphere, our qualified educators give individual student attention, ensuring every child discovers their inner potential and builds the confidence required to lead tomorrow.</textarea>
+              </div>
+            </div>
+
+            <!-- About Image -->
+            <div class="form-group">
+              <label class="form-label">About Section School Photograph</label>
+              <div style="display: flex; gap: 16px; align-items: center;">
+                <img id="preview-about-img" src="../assets/images/about-img.png" alt="About Image Preview" style="width: 140px; height: 90px; object-fit: cover; border-radius: 8px; border: 1px solid #CCC;">
+                <div>
+                  <button type="button" class="btn btn-outline btn-sm btn-upload-trigger" data-target-input="input-about-img">
+                    📷 Change About Photograph
+                  </button>
+                  <input type="file" id="input-about-img" class="image-upload-input" accept="image/*" data-preview="preview-about-img" data-val-field="val-about-img">
+                  <input type="hidden" id="val-about-img" value="assets/images/about-img.png">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 6: LEADERSHIP ================= -->
+        <div id="tab-leadership" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">School Leadership (Principal & Director)</h3>
+                <p class="card-subtitle">Manage names, roles, specializations, descriptions, and official portraits</p>
+              </div>
+              <button class="btn btn-primary btn-sm btn-save-tab" data-section="leadership">Save Leadership</button>
+            </div>
+
+            <div class="form-grid-2">
+              <!-- Principal Card -->
+              <div style="background: var(--soft-white); border-radius: var(--radius-md); padding: 22px; border: 1px solid var(--border-color);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+                  <h4 style="color: var(--charcoal); font-size: 1.1rem;">Principal Details</h4>
+                  <span class="badge badge-teal">Principal</span>
+                </div>
+
+                <div class="form-group" style="text-align: center; margin-bottom: 16px;">
+                  <img id="preview-principal-img" src="../assets/images/leadership/principal-hq.png" alt="Principal Preview" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 3px solid var(--warm-amber); margin: 0 auto 10px; display: block;">
+                  <button type="button" class="btn btn-outline btn-sm btn-upload-trigger" data-target-input="input-principal-img">
+                    📷 Change Principal Photo
+                  </button>
+                  <input type="file" id="input-principal-img" class="image-upload-input" accept="image/*" data-preview="preview-principal-img" data-val-field="val-principal-img">
+                  <input type="hidden" id="val-principal-img" value="assets/images/leadership/principal-hq.png">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="ldr-p-name">Full Name</label>
+                  <input type="text" id="ldr-p-name" class="form-control" value="MR. NASEEM ULLAH">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ldr-p-title">Official Title</label>
+                  <input type="text" id="ldr-p-title" class="form-control" value="PRINCIPAL OF FALCON ENGLISH SCHOOL">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ldr-p-spec">Specialization</label>
+                  <input type="text" id="ldr-p-spec" class="form-control" value="Educational Leadership & Academic Administration">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ldr-p-desc">Leadership Description / Bio</label>
+                  <textarea id="ldr-p-desc" class="form-control" rows="3">Guiding academic excellence, character development, and student-centered learning methodologies across all grade levels at Falcon English School.</textarea>
+                </div>
+              </div>
+
+              <!-- Director Card -->
+              <div style="background: var(--soft-white); border-radius: var(--radius-md); padding: 22px; border: 1px solid var(--border-color);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+                  <h4 style="color: var(--charcoal); font-size: 1.1rem;">Director Details</h4>
+                  <span class="badge badge-teal">Director</span>
+                </div>
+
+                <div class="form-group" style="text-align: center; margin-bottom: 16px;">
+                  <img id="preview-director-img" src="../assets/images/leadership/director-hq.png" alt="Director Preview" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 3px solid var(--warm-amber); margin: 0 auto 10px; display: block;">
+                  <button type="button" class="btn btn-outline btn-sm btn-upload-trigger" data-target-input="input-director-img">
+                    📷 Change Director Photo
+                  </button>
+                  <input type="file" id="input-director-img" class="image-upload-input" accept="image/*" data-preview="preview-director-img" data-val-field="val-director-img">
+                  <input type="hidden" id="val-director-img" value="assets/images/leadership/director-hq.png">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="ldr-d-name">Full Name</label>
+                  <input type="text" id="ldr-d-name" class="form-control" value="MR. SHER AHMED">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ldr-d-title">Official Title</label>
+                  <input type="text" id="ldr-d-title" class="form-control" value="DIRECTOR OF FALCON ENGLISH SCHOOL">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ldr-d-spec">Specialization</label>
+                  <input type="text" id="ldr-d-spec" class="form-control" value="Institutional Strategy & Development">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ldr-d-desc">Leadership Description / Bio</label>
+                  <textarea id="ldr-d-desc" class="form-control" rows="3">Directing institutional strategy, modern campus facilities, and visionary academic standards to prepare future leaders for global success.</textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 7: FACILITIES ================= -->
+        <div id="tab-facilities" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">School Facilities & Campus Infrastructure</h3>
+                <p class="card-subtitle">Add, edit, or delete facility cards, change images, and set VIP tags</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="btn-add-facility">
+                ➕ Add New Facility
+              </button>
+            </div>
+
+            <!-- Facilities Grid -->
+            <div class="cards-crud-grid" id="facilities-crud-list">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 8: ACADEMIC PROGRAMS ================= -->
+        <div id="tab-academics" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Academic Programs & Curriculum</h3>
+                <p class="card-subtitle">Configure programs that scroll horizontally on the homepage</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="btn-add-program">
+                ➕ Add New Program
+              </button>
+            </div>
+
+            <!-- Programs List -->
+            <div class="cards-crud-grid" id="academics-crud-list">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 9: REVIEWS & TESTIMONIALS ================= -->
+        <div id="tab-reviews" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Parents & Students Reviews</h3>
+                <p class="card-subtitle">Manage testimonials shown in the corner-to-corner reviews carousel</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="btn-add-review">
+                ➕ Add New Review
+              </button>
+            </div>
+
+            <!-- Reviews List -->
+            <div class="cards-crud-grid" id="reviews-crud-list">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 10: GALLERY ================= -->
+        <div id="tab-gallery" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">School Photo Gallery</h3>
+                <p class="card-subtitle">Upload and organize photographs of classrooms, labs, events, and campus</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="btn-add-gallery">
+                🖼️ Upload New Photo
+              </button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="cards-crud-grid" id="gallery-crud-list">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 11: EVENTS ================= -->
+        <div id="tab-events" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">School Events & Activities</h3>
+                <p class="card-subtitle">Manage upcoming ceremonies, competitions, and academic meets</p>
+              </div>
+              <button class="btn btn-primary btn-sm" id="btn-add-event">
+                ➕ Add New Event
+              </button>
+            </div>
+
+            <!-- Events List -->
+            <div class="cards-crud-grid" id="events-crud-list">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 12: ADMISSIONS CONFIG ================= -->
+        <div id="tab-admissions" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Admissions Section Configuration</h3>
+                <p class="card-subtitle">Configure application steps, required documents, and admin helpline</p>
+              </div>
+              <button class="btn btn-primary btn-sm btn-save-tab" data-section="admissions">Save Admissions</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="adm-heading">Admissions Headline</label>
+              <input type="text" id="adm-heading" class="form-control" value="Admissions Open at Falcon English School!">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="adm-desc">Admissions Overview Description</label>
+              <textarea id="adm-desc" class="form-control" rows="2">Give your child the opportunity to learn, grow, and build a brighter future with Falcon English School. Academic excellence, noble moral values, and global competencies.</textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="adm-helpline">Admissions Helpline Text</label>
+              <input type="text" id="adm-helpline" class="form-control" value="+92 3XX-XXXXXXX (Admin Desk)">
+            </div>
+
+            <!-- Required Documents Editor -->
+            <div class="form-group" style="margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+              <label class="form-label">Required Documents List (Comma-separated)</label>
+              <input type="text" id="adm-docs-input" class="form-control" value="Birth Certificate / B-Form, 4 Passport Photos, School Leaving Certificate, Parent CNIC">
+              <small style="color: var(--charcoal-muted);">Separate each required document with a comma</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 13: LOCATION & TIMINGS ================= -->
+        <div id="tab-location" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Location & Visiting Hours</h3>
+                <p class="card-subtitle">Coordinates, Google Maps interactive iframe, and operating hours</p>
+              </div>
+              <button class="btn btn-primary btn-sm btn-save-tab" data-section="location">Save Location Details</button>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loc-address">Campus Full Physical Address</label>
+              <input type="text" id="loc-address" class="form-control" value="Iqbal Nagar, Kuwari Colony, Manghopir, Karachi, Sindh, Pakistan">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loc-embed-url">Google Maps Embed URL</label>
+              <input type="text" id="loc-embed-url" class="form-control" value="https://maps.google.com/maps?q=24.968514,67.039753&hl=en&z=16&output=embed">
+              <small style="color: var(--charcoal-muted);">The URL used in the interactive map iframe</small>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Interactive Map Live Preview</label>
+              <div style="height: 260px; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--border-color);">
+                <iframe id="preview-map-frame" src="https://maps.google.com/maps?q=24.968514,67.039753&hl=en&z=16&output=embed" style="width: 100%; height: 100%; border: none;"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= TAB 14: SYSTEM & BACKUPS ================= -->
+        <div id="tab-system" class="tab-pane">
+          <div class="admin-card">
+            <div class="card-header-flex">
+              <div>
+                <h3 class="card-title">Data Backup & System Security</h3>
+                <p class="card-subtitle">Download complete backups of website content or update administrator credentials</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 16px; margin-bottom: 28px; flex-wrap: wrap;">
+              <button id="btn-download-backup" class="btn btn-primary">
+                💾 Download Complete Site Backup (JSON)
+              </button>
+              <button id="btn-trigger-restore" class="btn btn-outline">
+                📥 Restore Content from JSON File
+              </button>
+              <input type="file" id="input-restore-file" accept=".json" style="display: none;">
+            </div>
+
+            <!-- Password Change Form -->
+            <div style="background: var(--soft-white); border-radius: var(--radius-md); padding: 22px; max-width: 500px; border: 1px solid var(--border-color);">
+              <h4 style="margin-bottom: 12px; color: var(--charcoal);">Change Admin Password</h4>
+              <form id="form-change-password">
+                <div class="form-group">
+                  <label class="form-label" for="pwd-current">Current Password</label>
+                  <input type="password" id="pwd-current" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="pwd-new">New Password</label>
+                  <input type="password" id="pwd-new" class="form-control" placeholder="At least 6 characters" required>
+                </div>
+                <button type="submit" class="btn btn-amber btn-sm">
+                  Update Admin Password
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ================= EDIT / ADD MODAL DIALOG ================= -->
+  <div class="modal-overlay" id="crud-modal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="crud-modal-title">Edit Item</h3>
+        <button class="modal-close" id="btn-close-modal">&times;</button>
+      </div>
+      <form id="crud-modal-form">
+        <div id="crud-modal-fields">
+          <!-- Populated by JavaScript according to entity type -->
+        </div>
+        <div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border-color);">
+          <button type="button" class="btn btn-outline" id="btn-cancel-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="btn-save-modal">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="admin-toast">
+    <span style="font-size: 1.3rem;">✓</span>
+    <span id="admin-toast-text">Changes saved successfully!</span>
+  </div>
+
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
